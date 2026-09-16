@@ -14,19 +14,67 @@ The answer requires connecting information from multiple sections of multiple wi
 
 ### Step 1 — Prerequisites
 
+### Step 1 — Verify Python
+
 You need Python 3.11+ installed. Verify with:
 
 ```bash
 python --version
 ```
 
-### Step 2 — Clone and Install
+If your system uses python3, use:
+```
+python3 --version
+```
+Step 2 — Clone the Repository
+```
+git clone <repo-url>
+cd ai201-week1-instructor-demo
+```
+Step 3 — Create and Activate a Virtual Environment
+
+Create a virtual environment named .venv:
+
+`python -m venv .venv`
+
+Activate it:
+
+**macOS / Linux:**
+
+`source .venv/bin/activate`
+
+**Windows:
+**
+`.venv\Scripts\activate`
+
+Once activated, you should see (.venv) at the beginning of your terminal prompt.
+
+Step 4 — Install Dependencies
+
+With the virtual environment activated:
 
 ```bash
-git clone <repo-url>
-cd ai201-week1-starter-repo
 pip install -r requirements.txt
 ```
+Step 5 — Verify
+
+Check that your terminal is using the Python from your virtual environment:
+
+**macOS / Linux:**
+
+`which python`
+
+**Windows:**
+
+`where python`
+
+The path should point to the .venv directory.
+
+Step 6 — Deactivate the Virtual Environment
+
+When you're finished working on the project, you can deactivate the virtual environment:
+
+`deactivate`
 
 The first install will download the `all-MiniLM-L6-v2` sentence-transformers model (~80MB). This only happens once — it caches locally after that.
 
